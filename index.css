@@ -1,0 +1,180 @@
+.nav{
+ 
+    font-size:1rem;
+    margin: 0px;
+    text-decoration: none;
+    color:#6f4d7f;
+    padding-left:25%;
+    flex-wrap: nowrap;
+    position:sticky scroll;
+    top:1;
+   
+    
+    
+}
+.M{
+background-image: url("m1.jpg");
+background-size: cover;
+background-position:center;
+background-attachment:fixed;
+background-repeat: no-repeat;
+width:100%;
+height:100%;
+flex-wrap: nowrap;
+
+
+
+
+
+}
+
+a{
+    font-size:30px;
+    margin-top: 10px;
+    border:#7e698c  2px solid;
+    text-decoration: none;
+    color:#7e698c;
+    padding-left:30px;
+    padding-right: 30px;
+    text-shadow: -2px 2px 4px  #654a72;
+    text-shadow: -2px 2px 4px  ;
+   
+}
+/*#77a797
+#7c6189
+#6f4d7f
+#71557e 
+#8eb8b0
+#9dcac1
+#a08f65
+#75774a
+#75774a
+#7e698c   <
+
+*/
+a:hover{
+    font-size:30px;
+    margin-top: 10px;
+    border:#7e698c 2px solid;
+    text-decoration: none;
+    color:#7e698c;
+    padding-left:30px;
+    padding-right: 30px;
+    text-shadow: -2px 2px 4px #654a72 ;
+    background-color:#7e698c;
+    color:#bbcac7;
+    transition-duration: 0.5s;
+    flex-wrap: nowrap;
+}
+.h1{
+    width:100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top:10% ;
+   font-size: 50px;
+   color:#75774a;
+  flex-wrap: nowrap;
+}
+.h3{
+      width:100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top:2% ;
+   font-size: 20px;
+   color:#75774a;
+   flex-wrap: nowrap;
+}
+.h6{
+    width: 6px;
+    height: 2px;
+    color:#75774a;
+    font-size:20px;
+    width:100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-wrap: nowrap;
+}
+
+.footer{
+    background-attachment: fixed;
+    margin-top:19%;
+    margin: 0%;
+    background-color: #584168;
+    font-size:20px;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   color:#75774a;
+   width: 100%;
+   height: 5%;
+   position:fixed;
+   bottom: 0%;
+   left: 0%;
+   right: 0%;
+   flex-wrap: nowrap;
+   position:sticky scroll;
+   bottom:0;
+}
+.hi{
+    display: block;
+    align-content: center;
+}
+@media screen and (min-width:401px) and (max-width:768px){
+   
+    a{
+   
+   
+    font-size: 20px;
+    
+    }
+    .nav{
+      
+       display: flex;
+       justify-content: center;
+       align-content: center;
+       margin-left:-180px;
+       
+    }
+    .hi{
+        align-content: center;
+    }
+    
+}
+ 
+@media  screen and (max-width:400px) {
+    .nav{
+        flex-direction: column;
+        text-align: center;
+        font-size: 1px;
+    }
+    .h1{
+        font-size: 20px;
+        margin-top:25%;
+
+    }
+    .h3{
+        font-size: 10px;
+    }
+    .footer{
+        font-size: 12px;
+        padding: 5px;
+    }
+   a{
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 30%;
+    padding:5px;
+    
+   }
+  .M{
+    background-image: url("m9.jpg");
+  }
+  .hi{
+    align-content: center;
+  }
+}
